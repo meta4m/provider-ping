@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "fetchedAt": "2026-07-04T07:05:08.398Z",
+  "models": [
+    {
+      "id": "canopylabs/orpheus-arabic-saudi",
+      "ownedBy": "Canopy Labs",
+      "contextWindow": 4000,
+      "createdAt": "2025-12-16T23:07:19.000Z"
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "ownedBy": "OpenAI",
+      "contextWindow": 131072,
+      "createdAt": "2025-10-29T03:33:09.000Z"
+    },
+    {
+      "id": "meta-llama/llama-prompt-guard-2-22m",
+      "ownedBy": "Meta",
+      "contextWindow": 512,
+      "createdAt": "2025-05-30T19:08:21.000Z"
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "ownedBy": "OpenAI",
+      "contextWindow": 131072,
+      "createdAt": "2025-08-05T15:37:04.000Z"
+    },
+    {
+      "id": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "ownedBy": "Meta",
+      "contextWindow": 131072,
+      "createdAt": "2025-04-05T17:40:24.000Z"
+    },
+    {
+      "id": "llama-3.3-70b-versatile",
+      "ownedBy": "Meta",
+      "contextWindow": 131072,
+      "createdAt": "2024-12-06T01:15:54.000Z"
+    },
+    {
+      "id": "whisper-large-v3",
+      "ownedBy": "OpenAI",
+      "contextWindow": 448,
+      "createdAt": "2023-09-03T06:14:58.000Z"
+    },
+    {
+      "id": "groq/compound-mini",
+      "ownedBy": "Groq",
+      "contextWindow": 131072,
+      "createdAt": "2025-09-04T01:35:07.000Z"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "ownedBy": "OpenAI",
+      "contextWindow": 131072,
+      "createdAt": "2025-08-05T15:32:37.000Z"
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "ownedBy": "Alibaba Cloud",
+      "contextWindow": 131072,
+      "createdAt": "2026-05-09T01:06:16.000Z"
+    },
+    {
+      "id": "allam-2-7b",
+      "ownedBy": "SDAIA",
+      "contextWindow": 4096,
+      "createdAt": "2025-01-23T22:43:23.000Z"
+    },
+    {
+      "id": "llama-3.1-8b-instant",
+      "ownedBy": "Meta",
+      "contextWindow": 131072,
+      "createdAt": "2023-09-03T06:14:58.000Z"
+    },
+    {
+      "id": "qwen/qwen3-32b",
+      "ownedBy": "Alibaba Cloud",
+      "contextWindow": 131072,
+      "createdAt": "2025-05-28T01:44:06.000Z"
+    },
+    {
+      "id": "whisper-large-v3-turbo",
+      "ownedBy": "OpenAI",
+      "contextWindow": 448,
+      "createdAt": "2024-10-08T18:44:48.000Z"
+    },
+    {
+      "id": "canopylabs/orpheus-v1-english",
+      "ownedBy": "Canopy Labs",
+      "contextWindow": 4000,
+      "createdAt": "2025-12-19T23:18:36.000Z"
+    },
+    {
+      "id": "groq/compound",
+      "ownedBy": "Groq",
+      "contextWindow": 131072,
+      "createdAt": "2025-09-04T01:32:10.000Z"
+    },
+    {
+      "id": "meta-llama/llama-prompt-guard-2-86m",
+      "ownedBy": "Meta",
+      "contextWindow": 512,
+      "createdAt": "2025-05-30T19:09:25.000Z"
+    }
+  ]
+}

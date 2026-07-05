@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Runtime data generated on boot — DO NOT commit.
+# `data/seed.json` and `data/seed-source.ts` ARE committed (immutable
+# prebuilt list); everything under data/ beyond those two is per-install.
+data/providers.json
+data/secrets.json
+data/pings/
