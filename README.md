@@ -8,6 +8,8 @@ A snappy, single-admin, self-hosted webapp that monitors every LLM / inference p
 XChaCha20-Poly1305, plus a per-install salt. There's nothing to
 configure on first boot beyond picking an admin password.
 
+> **A note about this project** — provider-ping v1 was built end-to-end by the **MiniMax M3** model inside [FreeBuff](https://freebuff.com/get-started?ref=ref-a58644d5-76c8-4525-9960-025e356765cc&referrer=Irfan+Ullah), a free open-source CLI coding agent with several models to choose from. Use [my referral link](https://freebuff.com/get-started?ref=ref-a58644d5-76c8-4525-9960-025e356765cc&referrer=Irfan+Ullah) to register, it grants me free access to GLM 5.2. Report any issues, bugs, or feature requests to iullah@gmail.com — or simply open a new issue in this repo. I'll try my best to get to it as soon as possible.
+
 ![stack](https://img.shields.io/badge/Next.js-16-black)
 ![react](https://img.shields.io/badge/React-19-blue)
 ![tailwind](https://img.shields.io/badge/Tailwind-v4-38bdf8)
